@@ -2,9 +2,9 @@
 
 ---
 
-## Executive Summary & Architecture Roadmap
+## Summary And Architecture 
 
-This document establishes the theoretical, mathematical, and algorithmic foundations for a customer segmentation and behavior analytics pipeline for retail platforms (specifically modeled on the Olist e-commerce schema). Retail platforms operate on relational schemas where customer interactions span multiple entities, and naive modeling of such datasets frequently induces methodological errors. This framework presents a multi-stage pipeline structured across six pillars:
+This is a theoretical, mathematical, and algorithmic foundations for a customer segmentation and behavior analytics pipeline for retail platforms (specifically modeled on the Olist e-commerce schema). The framework presents a multi-stage pipeline structured across six pillars:
 
 ```
 +---------------------------------------------------------------------------------+
